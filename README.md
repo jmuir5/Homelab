@@ -61,10 +61,10 @@ Wazuh ingests logs from the following sources:
 
 | Date    | Topic                             | Summary                                        |
 |---------|-----------------------------------|------------------------------------------------|
-| planned | Vulnerability triage and patching | 8,000+ findings → remediation process → result |
-| planned | CIS hardening of the DMZ host     | baseline score → controls applied → result     |
+| planned | Vulnerability triage and patching | *8,000+ findings → remediation process → result* |
+| planned | CIS hardening of the DMZ host     | *baseline score → controls applied → result* |
 | planned | Detection engineering             | *nmap and vulnerability scanning detection.*   |
-
+| planned | Backup System | *identifying what needs to be backed up → implementing a plan to follow 3,2,1* |
 ## Lessons learned
 
 I started with a flat network, with 100% of my services exposed to the internet, all on the one host, predominantly accessible through Nginx proxy manager. This was functional when I was first starting out with self hosting, but as I learnt more about cybersecurity and as I invested more into my setup, I began to understand how insecure my setup was, and how a single compromised device would expose every device on my network. 
@@ -86,12 +86,12 @@ My homelab is far from complete, as demonstrated by my road map below. I am look
 
 - [ ] **Detection engineering**
   - [ ] Custom decoder and rules for reverse proxy logs
-  - [ ] Rules for cross-VLAN traffic originating in the DMZ
+  - [ ] Rules for detecting cross-VLAN traffic originating in the DMZ
   - [ ] Simulated attack exercises mapped to MITRE ATT&CK
   - [ ] Alert notifications
 - [ ] **Access and hardening**
-  - [ ] SSO and MFA in front of exposed services
-  - [ ] Rate limiting and automated banning (CrowdSec or fail2ban)
+  - [x] ~~SSO and MFA in front of exposed services~~ not suitable for my set up in its current state
+  - [x] Rate limiting and automated banning (CrowdSec or fail2ban)
   - [ ] Container hardening: per-app networks, non-root, dropped capabilities
   - [ ] Host baseline: key-only SSH, default-deny host firewalls, automated updates
   - [ ] Secrets management
@@ -105,8 +105,8 @@ My homelab is far from complete, as demonstrated by my road map below. I am look
 
 ```
 docs/          write-ups and diagrams
-configs/       sanitised config snippets
-detections/    custom Wazuh decoders and rules
+<!--configs/       sanitised config snippets
+detections/    custom Wazuh decoders and rules-->
 ```
 
 ## Notes on sanitisation
