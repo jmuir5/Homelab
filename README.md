@@ -101,13 +101,6 @@ My homelab is far from complete, as demonstrated by my road map below. I am look
 - [ ] **Documentation**
   - [ ] Publish write-ups on vulnerability triage and CIS hardening
 
-## Repository layout
-
-```
-docs/          write-ups and diagrams
-<!--configs/       sanitised config snippets
-detections/    custom Wazuh decoders and rules-->
-```
 
 ## Notes on sanitisation
 
